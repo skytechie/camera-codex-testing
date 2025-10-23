@@ -1,0 +1,88 @@
+# macOS 일반 파일
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+*.icloud
+
+# Xcode 사용자 설정
+xcuserdata/
+
+# Xcode 8 이전 호환 파일(필요 시)
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode 3 이전 호환 파일(필요 시)
+build/
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Obj‑C/Swift 헤더 맵
+*.hmap
+
+# 앱 패키징 파일
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+# 소스 코드를 포함하지 않으려면 아래 줄의 주석을 해제하세요.
+# Packages/
+# Package.pins
+# Package.resolved
+# .swiftpm
+.build/
+
+# CocoaPods – 일반적으로 Pods 폴더를 포함시키지만 제외하려면 주석 해제
+# Pods/
+# *.xcworkspace
+
+# Carthage
+Carthage/Build/
+
+# Accio
+Dependencies/
+.accio/
+
+# fastlane – 스크린샷과 리포트 등 자동 생성 파일
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# 코드 인젝션 프로젝트 (iOSInjectionProject)
+iOSInjectionProject/
+
+# Xcode 프로젝트 패치 – 프로젝트 파일 내부 제외
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+/*.gcno
+**/xcshareddata/WorkspaceSettings.xcsettings
